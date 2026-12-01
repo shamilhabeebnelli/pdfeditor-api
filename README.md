@@ -82,5 +82,5 @@ locally running server.
 
 ## License
 
-MIT - see LICENSE. All code in this repository is MIT-licensed and free to
+Fork-and-Use License (permission required to modify) - see LICENSE. All code in this repository is Fork-and-Use License (permission required to modify)-licensed and free to
 use, modify and redistribute.
