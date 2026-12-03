@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.svg" width="128" alt="pdfeditor-api logo"></p>
+
 # PDF Desk API
 
 Backend HTTP API for programmatic PDF text work, for developers to download
